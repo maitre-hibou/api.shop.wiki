@@ -11,3 +11,7 @@ Here are the main goals I set to myself while realizing this project :
 * Project will run locally on a Docker Compose stack. This stack should be accessible using Traefik, Nginx Proxy and also using host port mapping. For simplicity, I will not use HTTPS connection.
 * As I plan this to be a long term project, I will stick to the latest LTS version of Symfony (currently 6.4) to avoid managing to much version upgrades.
 * I want to maintain a codebase of functional tests covering at least 80% of the API.
+* I will use git flow branches management
+* I will use issues to track the steps of the development
+
+
